@@ -1,6 +1,6 @@
 # Ganzúa Lacre — página de descarga y proceso
 
-Página de [Ganzúa Lacre](https://pizarradas.github.io/ganzua-lacre/) (nombre provisional): una tipografía de plumilla y cincel para una empresa de salas de escape, hecha de principio a fin con la skill abierta [syx--typography](https://github.com/Pizarradas/syx--typography). La página se puede descargar, probar y leer: cuenta cómo se hizo la fuente y cómo funciona la skill.
+Página de [Ganzúa Lacre](https://pizarradas.github.io/ganzua-lacre/) (nombre provisional): una tipografía de plumilla y cincel para una empresa ficticia de salas de escape, hecha de principio a fin con la skill abierta [syx--typography](https://github.com/Pizarradas/syx--typography). La página se puede descargar, probar y leer: cuenta cómo se hizo la fuente y cómo funciona la skill.
 
 Construida sobre [SYX](https://github.com/pizarradas/syx) 5.1 (tema base `example-01`, modo claro) con una identidad propia, minimalista y blanca a la manera japonesa (papel, tinta sumi y el rojo de un sello) escrita como sobrescritura de tokens semánticos y piezas `lacre-*`, según `CONSUMING.md` de SYX. `npx syx-scan index.html css js --tema example-01` no da hallazgos.
 
